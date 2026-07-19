@@ -1,0 +1,75 @@
+
+
+
+.buttons-container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    gap: 20px;
+    color: #070a1b;
+    text-decoration: none;
+}
+
+.button1{
+    background-color: #ffff0064;
+    border: 2px solid #000000;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    border-radius: 5px;
+   
+}
+
+.button1:hover{
+    background-color: #ffff00;
+}
+
+
+.button2{
+    background-color: #de94ed6c;
+    border: 2px solid #000000;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.button2:hover{
+    background-color: #de94ed;
+}
+
+.button3{
+    background-color: #0015b188;
+    border: 2px solid #000000;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.button3:hover{
+    background-color: #0015b1;
+}
+
+.button4{
+    background-color: #e4a33189;
+    border: 2px solid #000000;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.button4:hover{
+    background-color: #e4a331;
+}
+
+
+

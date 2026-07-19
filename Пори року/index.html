@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Пори року</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="summer-theme">
+    <style>
+        body {
+            transition: background-color 0.5s ease;
+            font-family: sans-serif;
+            padding: 20px;
+        }
+
+        img {
+            max-width: 600px;
+            display: block;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        #season-description {
+            font-size: 1.1em;
+            color: #333;
+            max-width: 600px;
+            line-height: 1.5;
+        }
+    </style>
+    </head>
+
+    <body class="firstpage" style="background-color: #fffa9e;">
+
+        <h1 id="season-title">Літо</h1>
+
+
+        <p id="season-description">Літо — найтепліша та найяскравіша пора року, коли дні стають довгими, а ночі
+            короткими. Це ідеальний час для відпочинку на природі, подорожей та купання в річці чи морі.</p>
+
+        <div class="buttons-container">
+
+            <div class="button1"><button
+                    onclick="changeSeason('Літо', '#fffa9e', 'https://i.pinimg.com/1200x/4b/ae/9a/4bae9a15d27acab3340ed483faf892c2.jpg', 'Літо — найтепліша та найяскравіша пора року, коли дні стають довгими, а ночі короткими. Це ідеальний час для відпочинку на природі, подорожей та купання в річці чи морі.')">Літо</button>
+            </div>
+
+            <div class="button2"><button
+                    onclick="changeSeason('Весна', '#f3d1e6', 'https://i.pinimg.com/1200x/cf/a3/b7/cfa3b7cf2a4a13935c7d0c3ad84b542e.jpg', 'Весна — це час пробудження природи, коли тане сніг і з\'являються перші зелені листочки. Повітря наповнюється свіжістю, а навколо починають розпускатися перші весняні квіти.')">Весна</button>
+            </div>
+
+            <div class="button3"><button
+                    onclick="changeSeason('Зима', '#8baad1', 'https://i.pinimg.com/736x/2b/f6/84/2bf684bab557757a6b40476bfc7ca796.jpg', 'Зима огортає землю білосніжною ковдрою і приносить із собою атмосферу зимових свят. Це час затишних вечорів, морозних візерунків на вікнах та веселих розваг на снігу.')">Зима</button>
+            </div>
+
+            <div class="button4"><button
+                    onclick="changeSeason('Осінь', '#f7cf5c', 'https://i.pinimg.com/1200x/8d/b0/29/8db029ebea72ca05c0e591040e7d4f07.jpg', 'Осінь розфарбовує дерева в золоті та багряні кольори, створюючи неймовірні пейзажі. Дні стають прохолоднішими, вечори — довшими, а під ногами тихо шелестить опале листя.')">Осінь</button>
+            </div>
+        </div>
+
+        <img id="season-image" src="https://i.pinimg.com/1200x/4b/ae/9a/4bae9a15d27acab3340ed483faf892c2.jpg"
+            alt="Пора року">
+
+        <script>
+
+            function changeSeason(title, bgColor, imageUrl, description) {
+                document.getElementById("season-title").innerHTML = title;
+                document.getElementById("season-image").src = imageUrl;
+                document.body.style.backgroundColor = bgColor;
+
+
+                document.getElementById("season-description").innerHTML = description;
+            }
+        </script>
+    </body>
+
+</html>
